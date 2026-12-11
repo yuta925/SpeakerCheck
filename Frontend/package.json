@@ -21,14 +21,18 @@
     "firebase": "^10.3.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.15.0",
+    "react-router-dom": "^7.18.3",
     "react-scripts": "^5.0.1",
     "recharts": "^2.8.0",
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "http-proxy-middleware": "^2.0.12"
+  },
   "resolutions": {
-    "@types/react": "^18.2.21"
+    "@types/react": "^18.2.21",
+    "http-proxy-middleware": "^2.0.12"
   },
   "scripts": {
     "start": "react-scripts start",
